@@ -72,6 +72,7 @@ sev-report      (raw)?                   # AMD SEV-SNP attestation report
 stack                                    # goroutine stack trace (current)
 stackall                                 # goroutine stack trace (all)
 stat            <path>                   # show file information
+terminate                                # exit EFI Boot Services
 uefi                                     # UEFI information
 uptime                                   # show system running time
 windows,win,w                            # launch Windows UEFI boot manager
@@ -120,7 +121,7 @@ Compiling
 The [TamaGo compiler](https://github.com/usbarmory/tamago-go) is automatically
 downloaded and compiled as a `go tool` by the `Makefile`.
 
-Alternatively the `TAMAGO` environment variable can overridden to use the
+Alternatively the `TAMAGO` environment variable can be overridden to use the
 [latest binary release](https://github.com/usbarmory/tamago-go/releases/latest):
 
 ```sh
